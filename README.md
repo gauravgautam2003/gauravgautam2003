@@ -5,16 +5,19 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a171f7&center=true&vCenter=true&width=685&height=44&lines=Software%20engineer%20with%20Mern%20Stack%20Developer;AI%20Integration" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a171f7&center=true&vCenter=true&width=685&height=44&lines=Software%20engineer%20with%20Mern%20Stack%20and%20AI%20Integration;Full%20Stack%20MERN%20Developer;Learning%20Next.js%20and%20Modern%20React" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
 
-I am a passionate software engineer, AI & Data Science and detail-oriented Full Stack + AI Integration Developer currently pursuing a Bachelor of Technology in Computer Science &amp; Engineering. I enjoy building scalable web applications, responsive user interfaces, and real-time communication systems using modern web technologies.  
-My primary focus is on the MERN stack, RESTful APIs, authentication systems, and creating clean, user-friendly digital experiences. I enjoy solving real-world problems through hands-on projects and continuously improving my development and problem-solving skills.  
-I am also exploring LangChain, LangGraph, RAG, Redis, Docker, CI/CD Pipeline, Agentic AI and modern software engineering practices while strengthening my understanding of Operating Systems, DBMS, OOPs, and System Design.
+I am a passionate software engineer, AI &amp; Data Science and detail-oriented Full Stack + AI Integration Developer currently pursuing a Bachelor of Technology in Computer Science &amp; Engineering. I enjoy building scalable web applications, responsive user interfaces, and real-time communication systems using modern web technologies.
 
-🌱 &nbsp;I'm currently learning **Advanced Full Stack Web Development Next.js &amp; Modern React Ecosystem Scalable Backend Architecture Data Structures &amp; Algorithms with C++ AI Integration with LangChain, LangGraph &amp; RAG System Design Fundamentals**  
+My primary focus is on the MERN stack, RESTful APIs, authentication systems, and creating clean, user-friendly digital experiences. I enjoy solving real-world problems through hands-on projects and continuously improving my development and problem-solving skills.
+
+I am also exploring LangChain, LangGraph, RAG, Redis, Docker, CI/CD Pipeline, Agentic AI, and modern software engineering practices while strengthening my understanding of Operating Systems, DBMS, OOPs, and System Design.
+
+🌱 &nbsp;I'm currently learning **Advanced Full Stack Web Development, Next.js &amp; Modern React Ecosystem, Scalable Backend Architecture, Data Structures &amp; Algorithms with C++, and AI Integration with LangChain, LangGraph &amp; RAG System Design Fundamentals**
+
 💬 &nbsp;Ask me about **Software Engineer | DSA with C++ | Full-Stack MERN Developer | React • Node.js • MongoDB • Express.js | GitHub • Tailwind CSS**
 
 ### 🛠️ Tech Stack
@@ -66,14 +69,24 @@ I am also exploring LangChain, LangGraph, RAG, Redis, Docker, CI/CD Pipeline, Ag
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=gauravgautam2003&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=gauravgautam2003&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gauravgautam2003&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravgautam2003&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages" />
 </p>
 
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=gauravgautam2003&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gauravgautam2003&theme=github-compact&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="GitHub activity graph" />
+</p>
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gauravgautam2003/gauravgautam2003/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gauravgautam2003/gauravgautam2003/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/gauravgautam2003/gauravgautam2003/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ### 💭 Dev Quote
@@ -83,4 +96,5 @@ I am also exploring LangChain, LangGraph, RAG, Redis, Docker, CI/CD Pipeline, Ag
 </p>
 
 ---
+
 <p align="center"><i>⭐️ From <a href="https://github.com/gauravgautam2003">gauravgautam2003</a></i></p>
